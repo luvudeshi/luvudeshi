@@ -4,7 +4,9 @@
 </p>
 
 <p align="center">
+  <a href="mailto:luv.udeshi@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.linkedin.com/in/luv-udeshi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://math.mit.edu/research/highschool/primes/materials/2025/Udeshi-Chapman.pdf"><img src="https://img.shields.io/badge/Research_Paper-A31F34?style=for-the-badge&logo=arxiv&logoColor=white" alt="Research paper"></a>
   <a href="https://github.com/luvudeshi?tab=repositories"><img src="https://img.shields.io/badge/Repos-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
 </p>
 
@@ -14,7 +16,7 @@
 
 - 🎓 Computer Science student in the **Turing Scholars Honors** program at **UT Austin**
 - 🛠️ I like building things people can play with: webcam games, interactive math tools and simulated markets
-- 📫 Best way to reach me: [LinkedIn](https://www.linkedin.com/in/luv-udeshi/)
+- 📫 Best ways to reach me: [luv.udeshi@gmail.com](mailto:luv.udeshi@gmail.com) or [LinkedIn](https://www.linkedin.com/in/luv-udeshi/)
 
 ### 🚀 Featured projects
 
