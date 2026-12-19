@@ -6,7 +6,6 @@
 <p align="center">
   <a href="mailto:luv.udeshi@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.linkedin.com/in/luv-udeshi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://math.mit.edu/research/highschool/primes/materials/2025/Udeshi-Chapman.pdf"><img src="https://img.shields.io/badge/Research_Paper-A31F34?style=for-the-badge&logo=arxiv&logoColor=white" alt="Research paper"></a>
   <a href="https://github.com/luvudeshi?tab=repositories"><img src="https://img.shields.io/badge/Repos-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
 </p>
 
