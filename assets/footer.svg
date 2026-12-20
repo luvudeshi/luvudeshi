@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Always building something new. Feel free to poke around my repos!">
+<style>
+  .a { animation: m 9s linear infinite; } .b { animation: m2 6s linear infinite; }
+  @keyframes m { to { transform: translateX(-200px); } } @keyframes m2 { to { transform: translateX(-150px); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset=".5" stop-color="#db2777"/><stop offset="1" stop-color="#0891b2"/></linearGradient>
+<clipPath id="c"><rect width="1200" height="150" rx="20"/></clipPath></defs>
+<g clip-path="url(#c)">
+<path class="a" d="M0 70 Q50.0 56 100.0 70 T200 70 Q250.0 56 300.0 70 T400 70 Q450.0 56 500.0 70 T600 70 Q650.0 56 700.0 70 T800 70 Q850.0 56 900.0 70 T1000 70 Q1050.0 56 1100.0 70 T1200 70 Q1250.0 56 1300.0 70 T1400 70 Q1450.0 56 1500.0 70 T1600 70 Q1650.0 56 1700.0 70 T1800 70 V150 H0Z" fill="url(#g)" opacity=".35"/>
+<path class="b" d="M0 88 Q37.5 78 75.0 88 T150 88 Q187.5 78 225.0 88 T300 88 Q337.5 78 375.0 88 T450 88 Q487.5 78 525.0 88 T600 88 Q637.5 78 675.0 88 T750 88 Q787.5 78 825.0 88 T900 88 Q937.5 78 975.0 88 T1050 88 Q1087.5 78 1125.0 88 T1200 88 Q1237.5 78 1275.0 88 T1350 88 Q1387.5 78 1425.0 88 T1500 88 Q1537.5 78 1575.0 88 T1650 88 V150 H0Z" fill="url(#g)" opacity=".7"/>
+<text x="600" y="128" text-anchor="middle" fill="#fff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600">Always building something new. Feel free to poke around my repos!</text>
+</g>
+</svg>

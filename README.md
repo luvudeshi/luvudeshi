@@ -1,60 +1,52 @@
-<h1 align="center">Hi, I'm Luv Udeshi 👋</h1>
 <p align="center">
-  <b>Turing Scholar (CS) @ UT Austin</b>
+  <img src="assets/header.svg" width="100%" alt="Luv Udeshi · Turing Scholar · Computer Science @ UT Austin">
 </p>
 
 <p align="center">
-  <a href="mailto:luv.udeshi@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/luv-udeshi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://devpost.com/luv-udeshi"><img src="https://img.shields.io/badge/Devpost-003E54?style=for-the-badge&logo=devpost&logoColor=white" alt="Devpost"></a>
-  <a href="https://github.com/luvudeshi?tab=repositories"><img src="https://img.shields.io/badge/Repos-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
+  <a href="mailto:luv.udeshi@gmail.com"><img src="https://img.shields.io/badge/Email-11111b?style=for-the-badge&logo=gmail&logoColor=f472b6" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/luv-udeshi/"><img src="https://img.shields.io/badge/LinkedIn-11111b?style=for-the-badge&logo=linkedin&logoColor=60a5fa" alt="LinkedIn"></a>
+  <a href="https://devpost.com/luv-udeshi"><img src="https://img.shields.io/badge/Devpost-11111b?style=for-the-badge&logo=devpost&logoColor=67e8f9" alt="Devpost"></a>
+  <a href="https://github.com/luvudeshi?tab=repositories"><img src="https://img.shields.io/badge/Repos-11111b?style=for-the-badge&logo=github&logoColor=c4b5fd" alt="Repositories"></a>
 </p>
 
----
+<img src="assets/section-about.svg" width="100%" alt="About me">
 
-### 🧑‍💻 About me
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="whoami: Luv Udeshi, CS @ UT Austin, Turing Scholars Honors. Interests: webcam games, interactive math tools, simulated markets.">
+</p>
 
-- 🎓 Computer Science student in the **Turing Scholars Honors** program at **UT Austin**
-- 🛠️ I like building things people can play with: webcam games, interactive math tools and simulated markets
-- 📫 Best ways to reach me: [luv.udeshi@gmail.com](mailto:luv.udeshi@gmail.com) or [LinkedIn](https://www.linkedin.com/in/luv-udeshi/)
+<p align="center">
+  📫 <b>Best ways to reach me:</b> <a href="mailto:luv.udeshi@gmail.com">luv.udeshi@gmail.com</a> or <a href="https://www.linkedin.com/in/luv-udeshi/">LinkedIn</a>
+</p>
 
-### 🚀 Featured projects
+<img src="assets/section-projects.svg" width="100%" alt="Featured projects">
 
-| Project | What it is | Built with |
-|---|---|---|
-| 💃 **[Dance Fantasy](https://github.com/luvudeshi/dance-fantasy)** · [play](https://dancefantasy.tech/) | 🏆 **1st Place Overall** + 🥇 **SerpApi track** at HackTX 2026. Any song becomes an original dance routine, taught by a 3D dancer while your webcam scores every beat. | TypeScript · React · Three.js · MediaPipe · Python · Tiger Data |
-| 🥋 **[Odyssey Dojo](https://github.com/luvudeshi/odyssey-dojo)** · [play](https://odysseydojo.club) | 🥇 **Best Use of Tiger Data** at HackUTA 2026. A webcam fighting game that teaches real self-defense, one monster from Homer's *Odyssey* at a time. Solo or with a friend. | TypeScript · React Three Fiber · MediaPipe · Docker · Tiger Data |
-| 📈 **[Udeshi Markets](https://github.com/luvudeshi/udeshi-markets)** · [demo](https://udeshi-markets.vercel.app/) | A simulated electronic exchange: a deterministic C++20 limit order book, autonomous trading agents, and quant research tooling with a real-time trading terminal. | C++20 · Python (pybind11) · Next.js · PostgreSQL |
-| 📐 **[Graphualize](https://github.com/luvudeshi/graphualize)** · [try it](https://graphualize.vercel.app) | An in-browser graph theory workbench. Draw a graph and every property updates live; click one to see the proof drawn on the graph, or step through BFS, Dijkstra and Kruskal. | TypeScript · React · Cytoscape.js · Supabase |
-| 🩺 **[RDD: Respiratory Disease Detection](https://github.com/luvudeshi/RDD-Respiratory-Disease-Detection)** | 🏆 **Best Biomedical Hack** at HackTJ 12.0. Low-cost TB screening from a cough: an Arduino mic, aimed by webcam face tracking, feeds an XGBoost model trained on real coughs. | Python · XGBoost · OpenCV · dlib · Arduino |
-| 🧮 **[CC0 Circuit Construction](https://github.com/luvudeshi/CC0-circuit-construction)** | Research code for my [MIT PRIMES-USA 2025 paper](https://math.mit.edu/research/highschool/primes/materials/2025/Udeshi-Chapman.pdf). | Python |
+<p align="center">
+  <a href="https://github.com/luvudeshi/dance-fantasy"><img src="assets/cards/dance-fantasy.svg" width="49%" alt="Dance Fantasy: 1st Place Overall + SerpApi track at HackTX 2026. Any song becomes an original dance routine, taught by a 3D dancer while your webcam scores every beat."></a>
+  <a href="https://github.com/luvudeshi/odyssey-dojo"><img src="assets/cards/odyssey-dojo.svg" width="49%" alt="Odyssey Dojo: Best Use of Tiger Data at HackUTA 2026. A webcam fighting game that teaches real self-defense."></a>
+  <a href="https://github.com/luvudeshi/udeshi-markets"><img src="assets/cards/udeshi-markets.svg" width="49%" alt="Udeshi Markets: a simulated stock exchange with a C++20 limit order book and autonomous trading agents."></a>
+  <a href="https://github.com/luvudeshi/graphualize"><img src="assets/cards/graphualize.svg" width="49%" alt="Graphualize: an in-browser graph theory workbench."></a>
+  <a href="https://github.com/luvudeshi/RDD-Respiratory-Disease-Detection"><img src="assets/cards/rdd-respiratory-disease-detection.svg" width="49%" alt="RDD: Best Biomedical Hack at HackTJ 12.0. Low-cost TB screening from a cough."></a>
+  <a href="https://github.com/luvudeshi/CC0-circuit-construction"><img src="assets/cards/cc0-circuit-construction.svg" width="49%" alt="CC0 Circuit Construction: research code for my MIT PRIMES-USA 2025 paper."></a>
+</p>
 
-### 🧰 Tech stack
+<p align="center">
+  <b>Try them live →</b>
+  <a href="https://dancefantasy.tech/">Dance Fantasy</a> ·
+  <a href="https://odysseydojo.club">Odyssey Dojo</a> ·
+  <a href="https://udeshi-markets.vercel.app/">Udeshi Markets</a> ·
+  <a href="https://graphualize.vercel.app">Graphualize</a> ·
+  <a href="https://math.mit.edu/research/highschool/primes/materials/2025/Udeshi-Chapman.pdf">CC⁰ paper</a>
+</p>
 
-**Languages**<br>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-<img src="https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL">
+<img src="assets/section-stack.svg" width="100%" alt="Tech stack">
 
-**Frameworks & tools**<br>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
-<img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js">
-<img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white" alt="MediaPipe">
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-<img src="https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white" alt="CMake">
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,py,cpp,js,react,nextjs,threejs,postgres,docker,cmake,vercel,sklearn,tensorflow,opencv,arduino&perline=8" alt="TypeScript, Python, C++, JavaScript, React, Next.js, Three.js, PostgreSQL, Docker, CMake, Vercel, scikit-learn, TensorFlow, OpenCV, Arduino">
+</p>
 
-**ML & hardware**<br>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
-<img src="https://img.shields.io/badge/XGBoost-337AB7?style=flat-square" alt="XGBoost">
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow">
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV">
-<img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino">
+<p align="center"><sub>also: MediaPipe · XGBoost · pybind11 · Z3 · Supabase · Cytoscape.js</sub></p>
 
----
-
-<p align="center"><i>Always building something new. Feel free to poke around my repos!</i></p>
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Always building something new. Feel free to poke around my repos!">
+</p>
