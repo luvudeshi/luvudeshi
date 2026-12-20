@@ -12,7 +12,7 @@
 <img src="assets/section-about.svg" width="100%" alt="About me">
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="whoami: Luv Udeshi, CS @ UT Austin, Turing Scholars Honors. Interests: webcam games, interactive math tools, simulated markets.">
+  <img src="assets/about.svg" width="100%" alt="whoami: Luv Udeshi, CS & Math @ UT Austin, Turing Scholars Honors. Interests: webcam games, interactive math tools, simulated markets.">
 </p>
 
 <p align="center">
