@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Luv Udeshi · Turing Scholar · Computer Science @ UT Austin">
+  <img src="assets/header.svg" width="100%" alt="Luv Udeshi · Turing Scholar · Computer Science & Math @ UT Austin">
 </p>
 
 <p align="center">
