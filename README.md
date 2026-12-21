@@ -22,12 +22,12 @@
 <img src="assets/section-projects.svg" width="100%" alt="Featured projects">
 
 <p align="center">
-  <a href="https://github.com/luvudeshi/dance-fantasy"><img src="assets/cards/dance-fantasy.svg" width="49%" alt="Dance Fantasy: 1st Place Overall + SerpApi track at HackTX 2026. Any song becomes an original dance routine, taught by a 3D dancer while your webcam scores every beat."></a>
-  <a href="https://github.com/luvudeshi/odyssey-dojo"><img src="assets/cards/odyssey-dojo.svg" width="49%" alt="Odyssey Dojo: Best Use of Tiger Data at HackUTA 2026. A webcam fighting game that teaches real self-defense."></a>
-  <a href="https://github.com/luvudeshi/udeshi-markets"><img src="assets/cards/udeshi-markets.svg" width="49%" alt="Udeshi Markets: a simulated stock exchange with a C++20 limit order book and autonomous trading agents."></a>
-  <a href="https://github.com/luvudeshi/graphualize"><img src="assets/cards/graphualize.svg" width="49%" alt="Graphualize: an in-browser graph theory workbench."></a>
-  <a href="https://github.com/luvudeshi/RDD-Respiratory-Disease-Detection"><img src="assets/cards/rdd-respiratory-disease-detection.svg" width="49%" alt="RDD: Best Biomedical Hack at HackTJ 12.0. Low-cost TB screening from a cough."></a>
-  <a href="https://github.com/luvudeshi/CC0-circuit-construction"><img src="assets/cards/cc0-circuit-construction.svg" width="49%" alt="CC0 Circuit Construction: research code for my MIT PRIMES-USA 2025 paper."></a>
+  <a href="https://github.com/luvudeshi/dance-fantasy"><img src="assets/cards/dance-fantasy.svg" width="400" alt="Dance Fantasy: 1st Place Overall + SerpApi track at HackTX 2026. Any song becomes an original dance routine, taught by a 3D dancer while your webcam scores every beat."></a>
+  <a href="https://github.com/luvudeshi/odyssey-dojo"><img src="assets/cards/odyssey-dojo.svg" width="400" alt="Odyssey Dojo: Best Use of Tiger Data at HackUTA 2026. A webcam fighting game that teaches real self-defense."></a>
+  <a href="https://github.com/luvudeshi/udeshi-markets"><img src="assets/cards/udeshi-markets.svg" width="400" alt="Udeshi Markets: a simulated stock exchange with a C++20 limit order book and autonomous trading agents."></a>
+  <a href="https://github.com/luvudeshi/graphualize"><img src="assets/cards/graphualize.svg" width="400" alt="Graphualize: an in-browser graph theory workbench."></a>
+  <a href="https://github.com/luvudeshi/RDD-Respiratory-Disease-Detection"><img src="assets/cards/rdd-respiratory-disease-detection.svg" width="400" alt="RDD: Best Biomedical Hack at HackTJ 12.0. Low-cost TB screening from a cough."></a>
+  <a href="https://github.com/luvudeshi/CC0-circuit-construction"><img src="assets/cards/cc0-circuit-construction.svg" width="400" alt="CC0 Circuit Construction: research code for my MIT PRIMES-USA 2025 paper."></a>
 </p>
 
 <p align="center">
