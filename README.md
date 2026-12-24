@@ -28,6 +28,10 @@
   <a href="https://github.com/luvudeshi/graphualize"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luvudeshi/luvudeshi/main/assets/cards/graphualize.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/luvudeshi/luvudeshi/main/assets/cards/graphualize-light.svg"><img src="assets/cards/graphualize.svg" width="400" alt="Graphualize: an in-browser graph theory workbench."></picture></a>
   <a href="https://github.com/luvudeshi/RDD-Respiratory-Disease-Detection"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luvudeshi/luvudeshi/main/assets/cards/rdd-respiratory-disease-detection.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/luvudeshi/luvudeshi/main/assets/cards/rdd-respiratory-disease-detection-light.svg"><img src="assets/cards/rdd-respiratory-disease-detection.svg" width="400" alt="RDD: Best Biomedical Hack at HackTJ 12.0. Low-cost TB screening from a cough."></picture></a>
   <a href="https://github.com/luvudeshi/CC0-circuit-construction"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luvudeshi/luvudeshi/main/assets/cards/cc0-circuit-construction.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/luvudeshi/luvudeshi/main/assets/cards/cc0-circuit-construction-light.svg"><img src="assets/cards/cc0-circuit-construction.svg" width="400" alt="CC0 Circuit Construction: research code for my MIT PRIMES-USA 2025 paper."></picture></a>
+  <a href="https://github.com/luvudeshi/hallowand"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luvudeshi/luvudeshi/main/assets/cards/hallowand.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/luvudeshi/luvudeshi/main/assets/cards/hallowand-light.svg"><img src="assets/cards/hallowand.svg" width="400" alt="Hallowand: turns any phone into a motion controller for any web page."></picture></a>
+  <a href="https://github.com/luvudeshi/divisor-function-ranges"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luvudeshi/luvudeshi/main/assets/cards/divisor-function-ranges.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/luvudeshi/luvudeshi/main/assets/cards/divisor-function-ranges-light.svg"><img src="assets/cards/divisor-function-ranges.svg" width="400" alt="Divisor Ranges: counterexamples to two monotonicity conjectures on divisor functions, formalized in Lean 4."></picture></a>
+  <a href="https://github.com/luvudeshi/ghost-snap"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luvudeshi/luvudeshi/main/assets/cards/ghost-snap.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/luvudeshi/luvudeshi/main/assets/cards/ghost-snap-light.svg"><img src="assets/cards/ghost-snap.svg" width="400" alt="Ghost Snap: a what-if engine for NFL pass plays. Move a defender in a 3D stadium and an AI model replays the play live in your browser."></picture></a>
+  <a href="https://github.com/luvudeshi/amber-qnx"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luvudeshi/luvudeshi/main/assets/cards/amber-qnx.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/luvudeshi/luvudeshi/main/assets/cards/amber-qnx-light.svg"><img src="assets/cards/amber-qnx.svg" width="400" alt="Amber: a crash data recorder for cars, built on QNX 8.0, whose records stay intact through a power cut."></picture></a>
 </p>
 
 <p align="center">
@@ -36,7 +40,12 @@
   <a href="https://odysseydojo.club">Odyssey Dojo</a> ·
   <a href="https://udeshi-markets.vercel.app/">Udeshi Markets</a> ·
   <a href="https://graphualize.vercel.app">Graphualize</a> ·
-  <a href="https://math.mit.edu/research/highschool/primes/materials/2025/Udeshi-Chapman.pdf">CC⁰ paper</a>
+  <a href="https://hallowand.vercel.app">Hallowand</a> ·
+  <a href="https://ghost-snap-nine.vercel.app">Ghost Snap</a>
+  <br>
+  <b>Read the papers →</b>
+  <a href="https://math.mit.edu/research/highschool/primes/materials/2025/Udeshi-Chapman.pdf">CC⁰ circuits</a> ·
+  <a href="https://github.com/luvudeshi/divisor-function-ranges/blob/main/paper/main.pdf">Divisor function ranges</a>
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luvudeshi/luvudeshi/main/assets/section-stack.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/luvudeshi/luvudeshi/main/assets/section-stack-light.svg"><img src="assets/section-stack.svg" width="100%" alt="Tech stack"></picture>
